@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RiccaLab</title>
+  <meta name="description" content="RiccaLabは、3Dモデルや制作支援ツールを制作・配布している個人サークルです。">
+  <meta property="og:title" content="RiccaLab">
+  <meta property="og:description" content="3Dモデルと制作支援ツールを作っています。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="./" class="logo">Ricca<span>Lab</span></a>
+      <button class="nav-toggle" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <ul>
+          <li><a href="./" class="current">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="https://riccalab.booth.pm/" target="_blank" rel="noopener">BOOTH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Ricca<span>Lab</span></h1>
+        <p>3Dモデルと、制作をちょっと楽にするツールを作っています。</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About <small>RiccaLabについて</small></h2>
+        <p>
+          RiccaLabは、オリジナル3Dモデルや、Unity・Blender向けの制作支援ツールを制作している個人サークルです。<br>
+          アバター改変やワールド制作の中で「これがあったら便利なのに」と思ったものを形にして、BOOTHで配布しています。
+        </p>
+        <ul class="about-list">
+          <li>
+            <strong>3D Model</strong>
+            <p>VRChatなどで使えるオリジナル3Dモデルを制作しています。</p>
+          </li>
+          <li>
+            <strong>Unity Tools</strong>
+            <p>アバター改変・ワールド制作向けのEditor拡張を公開しています。</p>
+          </li>
+          <li>
+            <strong>Blender Add-ons</strong>
+            <p>モデリングやUV作業を手早くするアドオンを公開しています。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <h2 class="section-title">Products <small>商品紹介</small></h2>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="thumb" data-label="もちすず">
+              <span class="badge new">12.24 Release</span>
+              <img src="assets/img/mochisuzu.jpg" alt="もちすず">
+            </div>
+            <div class="product-body">
+              <span class="category">オリジナル3Dモデル</span>
+              <h3>もちすず</h3>
+              <p>RiccaLabの新作オリジナル3Dモデル。2026年12月24日発売予定です。</p>
+              <a href="products.html#mochisuzu" class="btn">詳しく見る</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="thumb" data-label="UV Stack">
+              <span class="badge">Free</span>
+              <img src="assets/img/uv-stack.jpg" alt="UV Stack">
+            </div>
+            <div class="product-body">
+              <span class="category">Blender アドオン</span>
+              <h3>UV Stack</h3>
+              <p>選択したUVの面を同じサイズに揃えて、同じ位置に重ねるアドオンです。</p>
+              <a href="products.html#uv-stack" class="btn">詳しく見る</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="thumb" data-label="ComponentFinder">
+              <span class="badge">Free</span>
+              <img src="assets/img/component-finder.jpg" alt="ComponentFinder">
+            </div>
+            <div class="product-body">
+              <span class="category">Unity Editor拡張</span>
+              <h3>ComponentFinder</h3>
+              <p>シーン内から、指定したコンポーネントを持つオブジェクトを検索できるツールです。</p>
+              <a href="products.html#component-finder" class="btn">詳しく見る</a>
+            </div>
+          </article>
+        </div>
+        <div class="center">
+          <a href="https://riccalab.booth.pm/" class="btn fill" target="_blank" rel="noopener">BOOTHショップを見る</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="terms.html">利用規約</a></li>
+        <li><a href="https://riccalab.booth.pm/" target="_blank" rel="noopener">BOOTH</a></li>
+      </ul>
+      <small>&copy; <span id="year">2026</span> RiccaLab</small>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

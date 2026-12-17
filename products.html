@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | RiccaLab</title>
+  <meta name="description" content="RiccaLabの3Dモデル・Unityツール・Blenderアドオンの紹介です。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="./" class="logo">Ricca<span>Lab</span></a>
+      <button class="nav-toggle" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="products.html" class="current">Products</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="https://riccalab.booth.pm/" target="_blank" rel="noopener">BOOTH</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-head">
+      <h1>Products</h1>
+      <p>購入・ダウンロードはBOOTHから行えます。</p>
+    </div>
+
+    <section class="product-detail" id="mochisuzu">
+      <div class="thumb" data-label="もちすず">
+        <span class="badge new">12.24 Release</span>
+        <img src="assets/img/mochisuzu.jpg" alt="もちすず">
+      </div>
+      <div>
+        <span class="category">オリジナル3Dモデル</span>
+        <h2>もちすず</h2>
+        <p>RiccaLabの新作オリジナル3Dモデルです。<br>詳しい内容は発売日にBOOTHの商品ページで公開します。</p>
+        <dl class="spec">
+          <dt>発売日</dt>
+          <dd>2026年12月24日</dd>
+          <dt>販売</dt>
+          <dd>BOOTH</dd>
+          <dt>利用規約</dt>
+          <dd><a href="terms.html#mochisuzu">VN3ライセンス</a></dd>
+        </dl>
+        <a href="https://riccalab.booth.pm/items/9211107" class="btn fill" target="_blank" rel="noopener">BOOTHで見る</a>
+      </div>
+    </section>
+
+    <section class="product-detail" id="uv-stack">
+      <div class="thumb" data-label="UV Stack">
+        <span class="badge">Free</span>
+        <img src="assets/img/uv-stack.jpg" alt="UV Stack">
+      </div>
+      <div>
+        <span class="category">Blender アドオン</span>
+        <h2>UV Stack</h2>
+        <p>選択した三角形・四角形のUV面を同じサイズに揃えて、同じ位置に重ねるBlenderアドオンです。</p>
+        <h3>主な機能</h3>
+        <ul>
+          <li>四角形は正方形、三角形は直角二等辺三角形に整えて重ねます</li>
+          <li>複数の面・複数のオブジェクトをまとめて処理できます</li>
+          <li>Undo（元に戻す）に対応しています</li>
+          <li>5頂点以上の面は処理対象外になります</li>
+        </ul>
+        <dl class="spec">
+          <dt>価格</dt>
+          <dd>無料</dd>
+          <dt>対応環境</dt>
+          <dd>Blender 5.0.0</dd>
+        </dl>
+        <a href="https://riccalab.booth.pm/items/8951906" class="btn fill" target="_blank" rel="noopener">BOOTHで見る</a>
+      </div>
+    </section>
+
+    <section class="product-detail" id="component-finder">
+      <div class="thumb" data-label="ComponentFinder">
+        <span class="badge">Free</span>
+        <img src="assets/img/component-finder.jpg" alt="ComponentFinder">
+      </div>
+      <div>
+        <span class="category">Unity Editor拡張</span>
+        <h2>ComponentFinder</h2>
+        <p>Unityのシーン内から、指定したコンポーネントを持つオブジェクトを検索するEditor拡張です。VRChatのワールド制作やアバター改変での利用を想定しています。</p>
+        <h3>主な機能</h3>
+        <ul>
+          <li>複数のコンポーネント・複数条件での検索</li>
+          <li>検索結果のピン留め</li>
+          <li>検索結果の一括選択</li>
+        </ul>
+        <p class="note">※Unity Editor上で動作するツールです。VRChat内やビルド後のワールドでは動作しません。</p>
+        <dl class="spec">
+          <dt>価格</dt>
+          <dd>無料</dd>
+          <dt>動作確認環境</dt>
+          <dd>Windows 11 64bit / Unity 2022.3.22f1</dd>
+          <dt>内容物</dt>
+          <dd>component_finder_v100.unitypackage、README.md</dd>
+        </dl>
+        <a href="https://riccalab.booth.pm/items/8413186" class="btn fill" target="_blank" rel="noopener">BOOTHで見る</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <ul>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="terms.html">利用規約</a></li>
+        <li><a href="https://riccalab.booth.pm/" target="_blank" rel="noopener">BOOTH</a></li>
+      </ul>
+      <small>&copy; <span id="year">2026</span> RiccaLab</small>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
