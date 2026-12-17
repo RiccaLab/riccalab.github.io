@@ -567,3 +567,26 @@ h1, h2, h3 {
 .site-footer a {
   color: var(--sub);
 }
+
+.license-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 4px;
+}
+
+.license-files a {
+  display: inline-block;
+  padding: 6px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.license-files a:hover {
+  background: var(--accent);
+  color: var(--white);
+  text-decoration: none;
+}
